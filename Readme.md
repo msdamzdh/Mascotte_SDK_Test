@@ -10,8 +10,8 @@ Whether you are working with a lightweight Vanilla JavaScript setup, a robust Re
 | :--------------------------------------------- | :------------------------------------------------------------ |
 | **[VanillaJS Example](./vanillaJS-example)**   | A lightweight implementation using Vite and plain JavaScript. |
 | **[React Example](./react-example)**           | Modern component-based implementation.                        |
-| **[TypeScript Example](./typescript-example)** | Type-safe implementation using React and TypeScript.          |
-| **[Next.js Example](./nextjs-example)**        | Full-stack framework integration with SSR configuration.      |
+| **[TypeScript Example](./typeScript-example)** | Type-safe implementation using React and TypeScript.          |
+| **[Next.js Example](./next-example)**        | Full-stack framework integration with SSR configuration.      |
 
 ## 🔑 Prerequisites
 
